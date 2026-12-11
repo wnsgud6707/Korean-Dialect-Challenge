@@ -1,0 +1,6 @@
+torch==2.6.0
+sacrebleu==2.6.0
+# Optional: reference-based semantic comparison
+transformers==4.49.0
+bleurt-pytorch==0.0.1
+sentencepiece==0.2.3

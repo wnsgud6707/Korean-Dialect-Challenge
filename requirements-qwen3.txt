@@ -1,0 +1,7 @@
+# Separate environment; retain torch==2.6.0 (CUDA wheel as appropriate).
+transformers==4.51.3
+peft==0.15.2
+accelerate==1.6.0
+bitsandbytes==0.46.1
+sacrebleu==2.6.0
+sentencepiece==0.2.3

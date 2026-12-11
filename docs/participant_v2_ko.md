@@ -1,3 +1,5 @@
+> 최신 순위 지표는 방언 분류 Macro F1, 표준어 변환 BLEU이며 BLEURT를 함께 표시합니다. 최신 모델·채점 절차는 [실험 안내](experiments_2026-12-11.md)를 참고하세요. 아래 초기 baseline의 CER/WER는 진단용 기록입니다.
+
 # recording-v2 참가자 재현 절차
 
 recording-v2 참가자용 실행 절차입니다. recording-v1과 별도 버전입니다.
